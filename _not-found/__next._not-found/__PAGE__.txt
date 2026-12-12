@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/yoake-note-lp-pages/_next/static/chunks/1e8blic1djf2d.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[97367,["$3"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3"],"$10"]
+12:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"morning min-h-svh","children":[["$","p",null,{"className":"bg-ink-900 px-4 py-1.5 text-center text-[0.6875rem] text-moon-50 md:text-small","children":"このページは MIRAI ASSIST が制作した見本です。記載内容はすべてサンプルです。"}],["$","header",null,{"className":"flex h-(--header-h) items-center border-b border-(--line) px-(--gutter)","children":["$","a",null,{"href":"/yoake-note-lp-pages/","className":"inline-flex min-h-11 items-center","aria-label":"YOAKE NOTE トップページへ","children":["$","span",null,{"className":"font-mincho text-[0.8125rem] tracking-[0.14em] sm:text-[0.9375rem] sm:tracking-[0.18em] whitespace-nowrap ","children":["Y",["$","span",null,{"className":"relative inline-block","children":["O",["$","span",null,{"aria-hidden":"true","className":"absolute top-1/2 left-[-0.12em] h-px w-[1.24em] bg-dawn-300"}]]}],"AKE NOTE"]}]}]}],["$","main",null,{"id":"main","className":"mx-auto max-w-[44rem] px-(--gutter) py-16 md:py-24","children":[["$","h1",null,{"className":"text-h2","children":"ページが見つかりません"}],["$","div",null,{"className":"doc-body mt-10 space-y-8","children":["$","p",null,{"className":"text-stone-600","children":"お探しのページは、移動または削除された可能性があります。"}]}],["$","p",null,{"className":"mt-16","children":["$","a",null,{"href":"/yoake-note-lp-pages/","className":"inline-flex min-h-11 items-center underline underline-offset-4","children":"トップページへ戻る"}]}]]}]]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#070b1c"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ページが見つかりません｜YOAKE NOTE（見本）"}],["$","meta","1",{"name":"description","content":"寝る前の30秒、LINEで記録するだけ。翌朝、コーチが返信します。生活リズムを少しずつ整える睡眠コーチング。7日間の無料体験から。※MIRAI ASSIST 制作の見本サイトです。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://fujikurakenjiwork-beep.github.io/yoake-note-lp-pages/_not-found/"}],["$","meta","4",{"property":"og:title","content":"YOAKE NOTE｜LINEで続ける睡眠コーチング（見本）"}],["$","meta","5",{"property":"og:description","content":"寝る前の30秒、LINEで記録するだけ。翌朝、コーチが返信します。生活リズムを少しずつ整える睡眠コーチング。7日間の無料体験から。※MIRAI ASSIST 制作の見本サイトです。"}],["$","meta","6",{"property":"og:url","content":"https://fujikurakenjiwork-beep.github.io/yoake-note-lp-pages/_not-found/"}],["$","meta","7",{"property":"og:site_name","content":"YOAKE NOTE"}],["$","meta","8",{"property":"og:locale","content":"ja_JP"}],["$","meta","9",{"property":"og:image","content":"https://fujikurakenjiwork-beep.github.io/yoake-note-lp-pages/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"夜明け前の空と YOAKE NOTE のロゴ"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"YOAKE NOTE｜LINEで続ける睡眠コーチング（見本）"}],["$","meta","16",{"name":"twitter:description","content":"寝る前の30秒、LINEで記録するだけ。翌朝、コーチが返信します。生活リズムを少しずつ整える睡眠コーチング。7日間の無料体験から。※MIRAI ASSIST 制作の見本サイトです。"}],["$","meta","17",{"name":"twitter:image","content":"https://fujikurakenjiwork-beep.github.io/yoake-note-lp-pages/og.png"}],["$","link","18",{"rel":"icon","href":"/yoake-note-lp-pages/icon.svg","type":"image/svg+xml"}],["$","link","19",{"rel":"apple-touch-icon","href":"/yoake-note-lp-pages/apple-touch-icon.png","sizes":"180x180"}],["$","$L12","20",{}]]}]}],null]}],null]}],"p":"$@13","v":null,"s":"$8"}},"a":"$@14","u":"$@15","b":"pQ6_kbc5bpHXuHKcEboe1"}
+c:null
+15:true
+8:300
+8:C
+14:0
+6:"$undefined"
+13:"$undefined"
+d:"$undefined"

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://fujikurakenjiwork-beep.github.io/yoake-note-lp-pages/sitemap.xml
